@@ -17,4 +17,3 @@ int fibo(int x)
     else 
         return fibo(x-1) + fibo(x-2);
 }
-
